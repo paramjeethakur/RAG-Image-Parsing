@@ -1,0 +1,4 @@
+llm_endpoint_name: databricks-gpt-oss-120b
+vector_search:
+  index_name: rag.rag_db.chunked_table_index
+  num_results: 3
